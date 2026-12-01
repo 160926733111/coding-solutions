@@ -42,9 +42,9 @@ Explanation: 2 does not exist in nums so return -1
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 31 MB (beats 99.50%)  
-**Submitted:** 2026-12-01T05:41:38.333Z  
+**Runtime:** 0 ms  
+**Memory:** 8.2 MB  
+**Submitted:** 2026-12-01T05:42:31.415Z  
 
 ```cpp
 class Solution {
