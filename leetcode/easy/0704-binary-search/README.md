@@ -43,8 +43,8 @@ Explanation: 2 does not exist in nums so return -1
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 31.1 MB (beats 84.57%)  
-**Submitted:** 2026-12-01T05:32:03.011Z  
+**Memory:** 31 MB (beats 99.50%)  
+**Submitted:** 2026-12-01T05:41:38.333Z  
 
 ```cpp
 class Solution {
